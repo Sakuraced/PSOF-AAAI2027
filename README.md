@@ -4,8 +4,8 @@ Zishang Chen, Yunan Li, Zhiyuan Julian Su, and Qi Qi. AAAI 2027.
 
 ## Materials
 
-- `Technical_Appendix.pdf`: proofs, detailed experimental setup, algorithms, and additional results.
-- `PSOF_Supplementary_Materials.zip`: the technical appendix, source files, and the original submission's code and road-network data.
+- `Technical_Appendix.pdf`: proofs, experimental setup, algorithms, and additional results.
+- `PSOF_Supplementary_Materials.zip`: the technical appendix, its source files, and the original submission's code and road-network data.
 
 The archive contains `code/`, `data/TransportationNetworks/`, and `requirements.txt`. The code covers DAGNet support prediction, FlowGD, restricted LP, and preprocessing. The data directory contains the 12 transportation networks used in the paper.
 
